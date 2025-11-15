@@ -6,10 +6,11 @@
   <a href="./HOME.md"><img src="https://img.shields.io/badge/Language-EN-green" alt="English"></a>
   <a href="./HOME_IT.md"><img src="https://img.shields.io/badge/Lingua-IT-lightgrey" alt="Italiano"></a>
 </p>
+
 # <p align="center">Tricharmé Control Authority (TCA)</p>
 
 <p align="center">
-  Version 1.0 · Last updated: November 8, 2025<br/>
+  Version 1.1.0 · Last updated: November 15, 2025<br/>
   Operating Company: MF di Michele Verdiani e Fabio Fogliati S.n.c. · License: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
 </p>
 
@@ -22,15 +23,40 @@
 
 ---
 
-## Why TCA
-TCA is the **official semantic system** of Tricharmé®: it governs identity, datasets, and information protocols, offering search engines and AI agents an **authenticated, transparent, and machine-readable** source on the brand, services, controlled vocabularies, authors, and policies.
+## 🧬 Version & Release Notes
+**Current TCA Authority Layer Version:** **1.1.0**  
+**Last Update:** *15 November 2025*
 
-> [!NOTE]
-> Public entry point for files: `https://tricharmeofficial.com/.well-known/`
+This release includes:  
+- Update of **problematiche-corpus.json → v1.1.0**  
+  (new conditions, revised descriptions, normalized `termCode`).  
+- Synchronization of GitHub/DataHub mirrors.  
+- Metadata refresh in **brand-context.json** (`lastUpdated`, `tcaGovernance.lastModified`).  
+- No structural changes to:  
+  – `authority-index.xml`  
+  – `license.json`  
+  – `ai-plugin.json`  
+  – `service-corpus.json`
+
+**Release Status:** Stable · Backward-compatible with v1.0  
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TCA%20Authority-v1.1.0-4A342E?style=flat&labelColor=C4A69F" alt="TCA Version Badge"/>
+</p>
+
+---
+
+## Why TCA
+TCA is the **official semantic authority system** of Tricharmé®: it governs identity, datasets, and information protocols, providing search engines and AI agents with an **authenticated, transparent, machine-readable** source about the brand, services, controlled vocabularies, authors, and governance.
+
+> [!NOTE]  
+> Public entry point for `.well-known` files:  
+> `https://tricharmeofficial.com/.well-known/`
 
 ---
 
 ## Quick Navigation
+
 | 📘 Documentation | 🏛️ Authority Layer | 🧩 Datasets | 👤 Profiles | 🔐 Policies |
 |:---|:---|:---|:---|:---|
 | **Home** (this page) | [Authority Index](https://tricharmeofficial.com/.well-known/authority-index.xml) | [Service Corpus](https://tricharmeofficial.com/.well-known/schema/service-corpus.json) | [Igor De Maria](https://tricharmeofficial.com/.well-known/schema/igor-de-maria.json) | [security.txt](https://tricharmeofficial.com/.well-known/security.txt) |
@@ -40,6 +66,7 @@ TCA is the **official semantic system** of Tricharmé®: it governs identity, da
 ---
 
 ## `.well-known` Structure
+
 ```text
 .well-known/
 ├─ authority-index.xml
@@ -48,93 +75,121 @@ TCA is the **official semantic system** of Tricharmé®: it governs identity, da
 ├─ openapi.yaml
 ├─ security.txt
 └─ schema/
-  ├─ service-corpus.json
-  ├─ problematiche-corpus.json
-  ├─ license.json
-  ├─ igor-de-maria.json
-  └─ fabio-fogliati.json
+   ├─ service-corpus.json
+   ├─ problematiche-corpus.json
+   ├─ license.json
+   ├─ igor-de-maria.json
+   └─ fabio-fogliati.json
 ```
 ---
-
 ## Authority Layer (overview)
-* **Indice principale** → [`authority-index.xml`](https://tricharmeofficial.com/.well-known/authority-index.xml)
-* **Manifesto di governance** → [`brand-context.json`](https://tricharmeofficial.com/.well-known/brand-context.json)
-* **Policy di sicurezza** → [`security.txt`](https://tricharmeofficial.com/.well-known/security.txt)
+
+* **Main index** → [`authority-index.xml`](https://tricharmeofficial.com/.well-known/authority-index.xml)  
+* **Governance manifest** → [`brand-context.json`](https://tricharmeofficial.com/.well-known/brand-context.json)  
+* **Security policy** → [`security.txt`](https://tricharmeofficial.com/.well-known/security.txt)
 
 <details>
-  <summary>Meta per crawler/LLM</summary>
+  <summary>Metadata for crawlers / LLMs</summary>
 
-* AI Plugin (reference): [`ai-plugin.json`](https://tricharmeofficial.com/.well-known/ai-plugin.json)
-* OpenAPI (stato: non implementata): [`openapi.yaml`](https://tricharmeofficial.com/.well-known/openapi.yaml)
+* **AI Plugin (reference only):**  
+  [`ai-plugin.json`](https://tricharmeofficial.com/.well-known/ai-plugin.json)
+
+* **OpenAPI (planned, not implemented):**  
+  [`openapi.yaml`](https://tricharmeofficial.com/.well-known/openapi.yaml)
 
 </details>
 
 ---
 
-## Dataset ufficiali
+## Official Datasets
 
-**1) Service Corpus**
-Servizi Tricharmé (Tricovisage®, Pureté, Renaissance, Élixir, Vitalité, Couleur, Identità Visuelle).
-* `JSON` • [https://tricharmeofficial.com/.well-known/schema/service-corpus.json](https://tricharmeofficial.com/.well-known/schema/service-corpus.json)
+### 1) Service Corpus  
+Structured definitions for all Tricharmé services  
+(Tricovisage®, Pureté, Renaissance, Élixir, Vitalité, Couleur, Identité Visuelle).  
+**JSON:** https://tricharmeofficial.com/.well-known/schema/service-corpus.json
 
-**2) Problematiche Corpus**
-Vocabolario controllato delle principali **condizioni cosmetiche non mediche** trattate nei rituali Tricharmé.
-* `JSON` • [https://tricharmeofficial.com/.well-known/schema/problematiche-corpus.json](https://tricharmeofficial.com/.well-known/schema/problematiche-corpus.json)
+### 2) Problematiche Corpus  
+Controlled vocabulary of **cosmetic (non-medical)** scalp & hair conditions relevant to Tricharmé rituals.  
+**JSON:** https://tricharmeofficial.com/.well-known/schema/problematiche-corpus.json
 
-**3) License Dataset**
-Licenza, attribuzione e criteri d’uso pubblico (CC BY 4.0) dei dataset TCA.
-* `JSON` • [https://tricharmeofficial.com/.well-known/schema/license.json](https://tricharmeofficial.com/.well-known/schema/license.json)
+### 3) License Dataset  
+Licensing, attribution rules and governance metadata (CC BY 4.0).  
+**JSON:** https://tricharmeofficial.com/.well-known/schema/license.json
 
 ---
 
-## Profili di Autorità
+## Authority Profiles
 
-| Ruolo | Profilo |
+| Role | Profile |
 |:---|:---|
 | Co-Founder & Head of Digital/Content | [Igor De Maria](https://tricharmeofficial.com/.well-known/schema/igor-de-maria.json) |
 | Co-Founder & Hair Specialist | [Fabio Fogliati](https://tricharmeofficial.com/.well-known/schema/fabio-fogliati.json) |
 
 ---
 
-## Plugin AI & API Reference
+## AI Plugin & API Reference
 
-* **AI Plugin Manifest**
-    [`ai-plugin.json`](https://tricharmeofficial.com/.well-known/ai-plugin.json)
-    *Assistente Tricharmé Specialist – reference only, API non attive.*
+### AI Plugin Manifest  
+[`ai-plugin.json`](https://tricharmeofficial.com/.well-known/ai-plugin.json)  
+*Tricharmé Specialist Assistant — reference only, API not active.*
 
-* **OpenAPI Definition**
-    [`openapi.yaml`](https://tricharmeofficial.com/.well-known/openapi.yaml)
-    *Specifiche tecniche pianificate per integrazione futura.*
+### OpenAPI Definition  
+[`openapi.yaml`](https://tricharmeofficial.com/.well-known/openapi.yaml)  
+*Technical specifications planned for future integrations.*
 
 ---
 
-## Dati legali (estratto)
+## Legal Information (summary)
 
-* **Denominazione:** MF di Michele Verdiani e Fabio Fogliati S.n.c.
-* **Forma giuridica:** Società in nome collettivo
-* **Sede legale:** Via Magenta 7/F – 10128 Torino (TO)
-* **P.IVA / C.F.:** 11786840014
-* **REA:** TO-1241052
-* **Albo Artigiani:** TO-368899
-* **ATECO:** 96.21.00 (Parrucchieri/Barbieri), 47.75.00 (Profumeria/Cosmetica)
-* **Fonte:** Visura Ordinaria CCIAA Torino (22/09/2025)
+* **Company name:** MF di Michele Verdiani e Fabio Fogliati S.n.c.  
+* **Legal form:** General Partnership (S.n.c.)  
+* **Registered office:** Via Magenta 7/F – 10128 Turin (TO), Italy  
+* **VAT / Tax Code:** 11786840014  
+* **REA:** TO-1241052  
+* **Artisan Registry:** TO-368899  
+* **ATECO Codes:**  
+  – 96.21.00 (Hairdressing / Barber services)  
+  – 47.75.00 (Cosmetics & personal care retail)  
+* **Source:** Official Company Register (CCIAA Turin, Visura 22/09/2025)
 
 ---
 
 ## Disclaimers
 
-* Tutti i rituali e trattamenti Tricharmé hanno **finalità esclusivamente cosmetiche ed estetiche** (non mediche).
-* I contenuti informativi hanno scopo divulgativo e non sostituiscono il parere medico.
-* In presenza di *red flag* o sospette patologie, rivolgersi a un medico tricologo o dermatologo qualificato.
-* © 2025 Igor De Maria & Fabio Fogliati – Tutti i diritti riservati.
+* All Tricharmé rituals and treatments have **exclusively cosmetic and aesthetic purposes** (non-medical).  
+* Informational content does not replace medical advice.  
+* In presence of red flags or suspected medical conditions, consult a dermatologist or tricologist.  
+* © 2025 Igor De Maria & Fabio Fogliati — All rights reserved.
 
 ---
 
-## Riferimenti
+## 🧬 Version & Release Notes
+**Current TCA Authority Layer Version:** **1.1.0**  
+**Last Update:** *15 November 2025*
 
-* 🌐 **Sito ufficiale:** [https://tricharmeofficial.com](https://tricharmeofficial.com)
-* 📧 **Email:** [posta1204@gmail.com](mailto:posta1204@gmail.com)
-* 📮 **PEC:** [mf_snc@pec.it](mailto:mf_snc@pec.it)
-* 🧾 **License Dataset:** [https://tricharmeofficial.com/.well-known/schema/license.json](https://tricharmeofficial.com/.well-known/schema/license.json)
-* 💾 **GitHub Mirror:** [`https://github.com/tricharmeofficial/tricharme-tca`](https://github.com/tricharmeofficial/tricharme-tca)
+This release includes:  
+- Update of **problematiche-corpus.json → v1.1.0**  
+  (new conditions, revised descriptions, normalized `termCode`).  
+- Synchronization of GitHub/DataHub mirrors.  
+- Metadata refresh in **brand-context.json** (`lastUpdated`, `tcaGovernance.lastModified`).  
+- No structural changes to:  
+  – `authority-index.xml`  
+  – `license.json`  
+  – `ai-plugin.json`  
+  – `service-corpus.json`
 
+**Release Status:** Stable · Backward-compatible with v1.0  
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TCA%20Authority-v1.1.0-4A342E?style=flat&labelColor=C4A69F" alt="TCA Version Badge"/>
+</p>
+
+---
+
+## References
+
+* 🌐 **Official website:** https://tricharmeofficial.com  
+* 📧 **Email:** posta1204@gmail.com  
+* 📮 **PEC:** mf_snc@pec.it  
+* 🧾 **License Dataset:** https://tricharmeofficial.com/.well-known/schema/license.json  
+* 💾 **GitHub Mirror:** https://github.com/tricharmeofficial/tricharme-tca
