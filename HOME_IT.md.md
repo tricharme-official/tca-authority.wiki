@@ -131,6 +131,31 @@ Licenza, attribuzione e criteri d’uso pubblico (CC BY 4.0) dei dataset TCA.
 
 ---
 
+## 🧬 Version & Release Notes
+**Current TCA Authority Layer Version:** **1.1.0**  
+**Last Update:** *15 November 2025*
+
+This release includes:  
+- Update of **problematiche-corpus.json → v1.1.0**  
+  (new conditions, revised descriptions, normalized `termCode`).  
+- Synchronization of GitHub/DataHub mirrors.  
+- Metadata refresh in **brand-context.json** (`lastUpdated`, `tcaGovernance.lastModified`).  
+- No structural changes to:  
+  – `authority-index.xml`  
+  – `license.json`  
+  – `ai-plugin.json`  
+  – `service-corpus.json`
+
+**Release Status:** Stable · Backward-compatible with v1.0  
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TCA%20Authority-v1.1.0-4A342E?style=flat&labelColor=C4A69F" alt="TCA Version Badge"/>
+</p>
+
+---
+
+
+
 ## Riferimenti
 
 * 🌐 **Sito ufficiale:** [https://tricharmeofficial.com](https://tricharmeofficial.com)
