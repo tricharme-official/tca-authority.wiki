@@ -1,15 +1,16 @@
 <p align="center">
-  <img src="https://tricharmeofficial.com/wp-content/uploads/2025/10/MonogrammaTC-302025000062775.webp" alt="Tricharmé Monogram" width="84" />
+  <img src="https://tricharmeofficial.com/wp-content/uploads/2025/10/MonogrammaTC-302025000062775.webp" alt="Monogramma Tricharmé" width="84" />
 </p>
 
 <p align="center">
-  <a href="./HOME_IT.md"><img src="https://img.shields.io/badge/Lingua-IT-green" alt="Italiano"></a>
-  <a href="./HOME.md"><img src="https://img.shields.io/badge/Language-EN-lightgrey" alt="English"></a>
+  <a href="./Home.md"><img src="https://img.shields.io/badge/Language-EN-4A342E" alt="English"></a>
+  <a href="./Home_IT.md"><img src="https://img.shields.io/badge/Lingua-IT-C4A69F" alt="Italiano"></a>
 </p>
+
 # <p align="center">Tricharmé Control Authority (TCA)</p>
 
 <p align="center">
-  Versione 1.0 · Ultimo aggiornamento: 8 novembre 2025<br/>
+  Versione 2.0.0 · Ultimo aggiornamento: 21 Novembre 2025<br/>
   Società operativa: MF di Michele Verdiani e Fabio Fogliati S.n.c. · Licenza: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
 </p>
 
@@ -17,29 +18,64 @@
   <a href="https://tricharmeofficial.com/.well-known/authority-index.xml"><img src="https://img.shields.io/badge/Authority%20Index-XML-4A342E" alt="Authority Index"></a>
   <a href="https://tricharmeofficial.com/.well-known/brand-context.json"><img src="https://img.shields.io/badge/Brand%20Context-JSON-7B5E57" alt="Brand Context"></a>
   <a href="https://tricharmeofficial.com/.well-known/schema/service-corpus.json"><img src="https://img.shields.io/badge/Service%20Corpus-JSON-C4A69F" alt="Service Corpus"></a>
-  <a href="https://tricharmeofficial.com/.well-known/security.txt"><img src="https://img.shields.io/badge/Security.txt-OK-F4EDE6" alt="security.txt"></a>
+  <a href="https://tricharmeofficial.com/.well-known/security.txt"><img src="https://img.shields.io/badge/security.txt-OK-F4EDE6" alt="security.txt"></a>
+</p>
+
+---
+
+## 🧬 Versione & Note di Rilascio (TCA 2.0.0)
+
+**Versione corrente:** **2.0.0**  
+**Data rilascio:** *21 Novembre 2025*  
+**Stato:** Stable · Production · Retrocompatibile con 1.x
+
+### Novità principali della release:
+
+- Aggiornamento strutturale completo del TCA Authority Layer  
+- Aggiunta dell’**ontologia namespace** → `/ns/tca.rdf`  
+- Nuovo **vocabulary-corpus.json** (1.967 termini)  
+- Logica **matchProfile** potenziata nei DefinedTerm  
+- Aggiornamento di **brand-context.json** con nuovi metadati di governance  
+- Miglioramento dei collegamenti dell’authority-index e interoperabilità AI  
+- Sincronizzazione GitHub/DataHub  
+- Tutti i file validati (JSON-LD, RDF/XML, Schema.org, W3C)
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TCA%20Authority-v2.0.0-4A342E?style=flat&labelColor=C4A69F" alt="TCA Version Badge"/>
 </p>
 
 ---
 
 ## Perché TCA
-TCA è il **sistema semantico ufficiale** di Tricharmé®: governa identità, dataset e protocolli informativi, offrendo a motori di ricerca e agenti AI una fonte **autenticata, trasparente e machine-readable** su brand, servizi, vocabolari controllati, autori e policy.
 
-> [!NOTE]
-> Punto d’ingresso pubblico dei file: `https://tricharmeofficial.com/.well-known/`
+TCA è il **sistema ufficiale di autorità semantica** del brand Tricharmé®.  
+Garantisce:
+
+- Identità verificata  
+- Governance strutturata  
+- Vocabolari controllati  
+- Dataset machine-readable  
+
+offrendo a motori di ricerca, agenti AI e knowledge graph una fonte **autenticata, trasparente e canonica** sull’ecosistema Tricharmé.
+
+> [!NOTE]  
+> Punto di ingresso pubblico dei file `.well-known`:  
+> `https://tricharmeofficial.com/.well-known/`
 
 ---
 
-## Navigazione rapida
+## Navigazione Rapida
+
 | 📘 Documentazione | 🏛️ Authority Layer | 🧩 Dataset | 👤 Profili | 🔐 Policy |
 |:---|:---|:---|:---|:---|
 | **Home** (questa pagina) | [Authority Index](https://tricharmeofficial.com/.well-known/authority-index.xml) | [Service Corpus](https://tricharmeofficial.com/.well-known/schema/service-corpus.json) | [Igor De Maria](https://tricharmeofficial.com/.well-known/schema/igor-de-maria.json) | [security.txt](https://tricharmeofficial.com/.well-known/security.txt) |
-| | [Brand Context](https://tricharmeofficial.com/.well-known/brand-context.json) | [Problematiche Corpus](https://tricharmeofficial.com/.well-known/schema/problematiche-corpus.json) | [Fabio Fogliati](https://tricharmeofficial.com/.well-known/schema/fabio-fogliati.json) | [License Dataset](https://tricharmeofficial.com/.well-known/schema/license.json) |
-| | [AI Plugin](https://tricharmeofficial.com/.well-known/ai-plugin.json) · [OpenAPI](https://tricharmeofficial.com/.well-known/openapi.yaml) | — | — | — |
+| | [Brand Context](https://tricharmeofficial.com/.well-known/brand-context.json) | [Problem Corpus](https://tricharmeofficial.com/.well-known/schema/problematiche-corpus.json) | [Fabio Fogliati](https://tricharmeofficial.com/.well-known/schema/fabio-fogliati.json) | [License Dataset](https://tricharmeofficial.com/.well-known/schema/license.json) |
+| | [AI Plugin](https://tricharmeofficial.com/.well-known/ai-plugin.json) · [OpenAPI](https://tricharmeofficial.com/.well-known/openapi.yaml) | [Vocabulary Corpus](https://tricharmeofficial.com/.well-known/schema/vocabulary-corpus.json) | — | — |
 
 ---
 
-## Struttura `.well-known`
+## Struttura `.well-known` (TCA 2.0.0)
+
 ```text
 .well-known/
 ├─ authority-index.xml
@@ -47,119 +83,143 @@ TCA è il **sistema semantico ufficiale** di Tricharmé®: governa identità, da
 ├─ ai-plugin.json
 ├─ openapi.yaml
 ├─ security.txt
+├─ ns/
+│   └─ tca.rdf
 └─ schema/
-  ├─ service-corpus.json
-  ├─ problematiche-corpus.json
-  ├─ license.json
-  ├─ igor-de-maria.json
-  └─ fabio-fogliati.json
+    ├─ service-corpus.json
+    ├─ problematiche-corpus.json
+    ├─ vocabulary-corpus.json
+    ├─ license.json
+    ├─ igor-de-maria.json
+    └─ fabio-fogliati.json
 ```
+---
+## Authority Layer (Panoramica)
+
+L’Authority Layer rappresenta il **livello semantico superiore** della Tricharmé Control Authority (TCA).  
+Definisce identità, governance, logiche di collegamento, AI discoverability e regole di namespace per l’intero ecosistema di dataset.
+
+È composto da quattro sotto-layer funzionali:
 
 ---
 
-## Authority Layer (overview)
-* **Indice principale** → [`authority-index.xml`](https://tricharmeofficial.com/.well-known/authority-index.xml)
-* **Manifesto di governance** → [`brand-context.json`](https://tricharmeofficial.com/.well-known/brand-context.json)
-* **Policy di sicurezza** → [`security.txt`](https://tricharmeofficial.com/.well-known/security.txt)
+### 🏛️ 1) Core Authority Files (Livello Root)
+
+Sono i **punti di ingresso primari** utilizzati da motori di ricerca, sistemi AI, semantic crawler e verificatori esterni.
+
+**• Authority Index principale**  
+[`authority-index.xml`](https://tricharmeofficial.com/.well-known/authority-index.xml)  
+Manifesto centrale che collega tutti i dataset TCA, l’ontologia, i riferimenti legali, i metadati e le statistiche di sistema.
+
+**• Manifesto di Governance del Brand**  
+[`brand-context.json`](https://tricharmeofficial.com/.well-known/brand-context.json)  
+Definisce identità del brand, struttura organizzativa, licenze e regole di governance.
+
+**• Security Policy (RFC 9116)**  
+[`security.txt`](https://tricharmeofficial.com/.well-known/security.txt)
+
+---
+
+### 🤖 2) AI Interaction Layer
+
+File progettati specificamente per agenti AI e crawler.
+
+**• AI Plugin Manifest**  
+[`ai-plugin.json`](https://tricharmeofficial.com/.well-known/ai-plugin.json)  
+Manifesto di riferimento per il “Tricharmé Specialist Assistant”.
+
+**• Specifica OpenAPI (Stub)**  
+[`openapi.yaml`](https://tricharmeofficial.com/.well-known/openapi.yaml)  
+Definizione API pianificata; non ancora implementata.
 
 <details>
-  <summary>Meta per crawler/LLM</summary>
+<summary>Note aggiuntive per AI / crawler</summary>
 
-* AI Plugin (reference): [`ai-plugin.json`](https://tricharmeofficial.com/.well-known/ai-plugin.json)
-* OpenAPI (stato: non implementata): [`openapi.yaml`](https://tricharmeofficial.com/.well-known/openapi.yaml)
+- Tutti i manifesti TCA usano URL stabili  
+- Compatibilità piena con JSON-LD 1.1  
+- L'Authority Index è leggibile anche in RDF/XML  
+- L’AI Plugin referenzia l’intera architettura TCA  
+- L’ontologia fornisce validazione alle proprietà `tca:*`  
 
 </details>
 
 ---
 
-## Dataset ufficiali
+### 🧬 3) Namespace Layer (Ontologia)
 
-**1) Service Corpus**
-Servizi Tricharmé (Tricovisage®, Pureté, Renaissance, Élixir, Vitalité, Couleur, Identità Visuelle).
-* `JSON` • [https://tricharmeofficial.com/.well-known/schema/service-corpus.json](https://tricharmeofficial.com/.well-known/schema/service-corpus.json)
+La spina dorsale semantica dell’intero sistema.
 
-**2) Problematiche Corpus**
-Vocabolario controllato delle principali **condizioni cosmetiche non mediche** trattate nei rituali Tricharmé.
-* `JSON` • [https://tricharmeofficial.com/.well-known/schema/problematiche-corpus.json](https://tricharmeofficial.com/.well-known/schema/problematiche-corpus.json)
+**• Ontologia TCA (RDF/XML)**  
+[`tca.rdf`](https://tricharmeofficial.com/.well-known/ns/tca.rdf)  
+Definisce tutte le proprietà TCA personalizzate, incluse:  
+`tca:genre`, `tca:status`, `tca:recordCount`,  
+`tca:mirrorUrl`, `tca:legalDocument`,  
+`tca:systemStats`, `tca:totalDatasets`,  
+`tca:matchProfile`, ecc.
 
-**3) License Dataset**
-Licenza, attribuzione e criteri d’uso pubblico (CC BY 4.0) dei dataset TCA.
-* `JSON` • [https://tricharmeofficial.com/.well-known/schema/license.json](https://tricharmeofficial.com/.well-known/schema/license.json)
+IRI del namespace:  
+`https://tricharmeofficial.com/.well-known/ns/tca#`
 
----
-
-## Profili di Autorità
-
-| Ruolo | Profilo |
-|:---|:---|
-| Co-Founder & Head of Digital/Content | [Igor De Maria](https://tricharmeofficial.com/.well-known/schema/igor-de-maria.json) |
-| Co-Founder & Hair Specialist | [Fabio Fogliati](https://tricharmeofficial.com/.well-known/schema/fabio-fogliati.json) |
+Percorso:  
+`.well-known/ns/tca.rdf`
 
 ---
 
-## Plugin AI & API Reference
+### 📚 4) Semantic Corpus Layer (Dataset Layer)
 
-* **AI Plugin Manifest**
-    [`ai-plugin.json`](https://tricharmeofficial.com/.well-known/ai-plugin.json)
-    *Assistente Tricharmé Specialist – reference only, API non attive.*
+Dataset strutturati in JSON-LD che descrivono servizi, vocabolari, governance e profili persona.
 
-* **OpenAPI Definition**
-    [`openapi.yaml`](https://tricharmeofficial.com/.well-known/openapi.yaml)
-    *Specifiche tecniche pianificate per integrazione futura.*
+Percorso:  
+`.well-known/schema/`
 
----
+**• Service Corpus**  
+[`service-corpus.json`](https://tricharmeofficial.com/.well-known/schema/service-corpus.json)
 
-## Dati legali (estratto)
+**• Problematiche Corpus**  
+[`problematiche-corpus.json`](https://tricharmeofficial.com/.well-known/schema/problematiche-corpus.json)
 
-* **Denominazione:** MF di Michele Verdiani e Fabio Fogliati S.n.c.
-* **Forma giuridica:** Società in nome collettivo
-* **Sede legale:** Via Magenta 7/F – 10128 Torino (TO)
-* **P.IVA / C.F.:** 11786840014
-* **REA:** TO-1241052
-* **Albo Artigiani:** TO-368899
-* **ATECO:** 96.21.00 (Parrucchieri/Barbieri), 47.75.00 (Profumeria/Cosmetica)
-* **Fonte:** Visura Ordinaria CCIAA Torino (22/09/2025)
+**• Vocabulary Corpus**  
+[`vocabulary-corpus.json`](https://tricharmeofficial.com/.well-known/schema/vocabulary-corpus.json)
 
----
+**• License Dataset**  
+[`license.json`](https://tricharmeofficial.com/.well-known/schema/license.json)
 
-## Disclaimers
-
-* Tutti i rituali e trattamenti Tricharmé hanno **finalità esclusivamente cosmetiche ed estetiche** (non mediche).
-* I contenuti informativi hanno scopo divulgativo e non sostituiscono il parere medico.
-* In presenza di *red flag* o sospette patologie, rivolgersi a un medico tricologo o dermatologo qualificato.
-* © 2025 Igor De Maria & Fabio Fogliati – Tutti i diritti riservati.
+**• Manifest Persona**  
+[`igor-de-maria.json`](https://tricharmeofficial.com/.well-known/schema/igor-de-maria.json)  
+[`fabio-fogliati.json`](https://tricharmeofficial.com/.well-known/schema/fabio-fogliati.json)
 
 ---
 
-## 🧬 Version & Release Notes
-**Current TCA Authority Layer Version:** **1.1.0**  
-**Last Update:** *15 November 2025*
+## 🔁 Mirror GitHub (Sync)
 
-This release includes:  
-- Update of **problematiche-corpus.json → v1.1.0**  
-  (new conditions, revised descriptions, normalized `termCode`).  
-- Synchronization of GitHub/DataHub mirrors.  
-- Metadata refresh in **brand-context.json** (`lastUpdated`, `tcaGovernance.lastModified`).  
-- No structural changes to:  
-  – `authority-index.xml`  
-  – `license.json`  
-  – `ai-plugin.json`  
-  – `service-corpus.json`
+Tutti i file dell’Authority Layer sono sincronizzati con il repository:  
+https://github.com/tricharme-official/tca-authority
 
-**Release Status:** Stable · Backward-compatible with v1.0  
+Endpoint RAW per agenti AI:
 
-<p align="center">
-  <img src="https://img.shields.io/badge/TCA%20Authority-v1.1.0-4A342E?style=flat&labelColor=C4A69F" alt="TCA Version Badge"/>
-</p>
+- Authority Index  
+  https://raw.githubusercontent.com/tricharme-official/tca-authority/main/.well-known/authority-index.xml
+
+- Ontologia Namespace  
+  https://raw.githubusercontent.com/tricharme-official/tca-authority/main/.well-known/ns/tca.rdf
+
+- Tutti i dataset sotto `.well-known/schema/`
 
 ---
 
+## 📘 Tabella Riassuntiva
 
-
-## Riferimenti
-
-* 🌐 **Sito ufficiale:** [https://tricharmeofficial.com](https://tricharmeofficial.com)
-* 📧 **Email:** [posta1204@gmail.com](mailto:posta1204@gmail.com)
-* 📮 **PEC:** [mf_snc@pec.it](mailto:mf_snc@pec.it)
-* 🧾 **License Dataset:** [https://tricharmeofficial.com/.well-known/schema/license.json](https://tricharmeofficial.com/.well-known/schema/license.json)
-* 💾 **GitHub Mirror:** [`https://github.com/tricharmeofficial/tricharme-tca`](https://github.com/tricharmeofficial/tricharme-tca)
+| Layer | File | Funzione |
+|-------|------|----------|
+| Authority Root | authority-index.xml | Manifesto centrale del sistema |
+| Governance | brand-context.json | Identità del brand & metadati |
+| Sicurezza | security.txt | Disclosure & policy di sicurezza |
+| AI Interaction | ai-plugin.json | Manifesto AI agent |
+| AI Interaction | openapi.yaml | Stub API |
+| Namespace | ns/tca.rdf | Ontologia & proprietà personalizzate |
+| Corpus | service-corpus.json | Definizioni dei servizi |
+| Corpus | problematiche-corpus.json | Dataset condizioni cosmetiche |
+| Corpus | vocabulary-corpus.json | Sinonimi & mappature semantiche |
+| Corpus | license.json | Licensing & governance |
+| Corpus | igor-de-maria.json | Profilo persona |
+| Corpus | fabio-fogliati.json | Profilo persona |
